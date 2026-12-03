@@ -477,7 +477,7 @@ export default class Spaces extends View {
       .justify_center()
       .rounded(4)
       .border_l(3)
-      .border_color(on ? t.accent : "#00000000")
+      .border_color(on ? t.foreground : "#00000000")
       .when(on, (el) => el.bg(t.selected))
       .when(!on, (el) => el.hover((s) => s.bg(t.hover)))
       .when(this.pressed === w.id && this.over !== w.id, (el) => el.opacity(0.5))

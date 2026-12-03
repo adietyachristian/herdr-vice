@@ -366,7 +366,7 @@ export default class Agents extends View {
         .items_center()
         .gap(9)
         .border_l(3)
-        .border_color(a.focused ? t.accent : "#00000000")
+        .border_color(a.focused ? t.foreground : "#00000000")
         .when(a.focused, (el) => el.bg(t.selected))
         .cursor_pointer()
         .hover((s) => s.bg(t.hover))
@@ -439,7 +439,7 @@ export default class Agents extends View {
       .min_h(0)
       .bg(t.chrome)
       .border_t(2)
-      .border_color(t.accent)
+      .border_color(t.border)
       .text_size(13)
       .when(!collapsed, (el) =>
         el.child(
@@ -451,7 +451,7 @@ export default class Agents extends View {
             .flex_none()
             .items_center()
             .justify_between()
-            .child(div().font_family("Anton").text_size(15).text_color(t.accent).child("CREW"))
+            .child(div().font_family("Anton").text_size(15).text_color(t.foreground).child("CREW"))
             .child(
               div()
                 .id("ag-sort")

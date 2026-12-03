@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="112" viewBox="0 0 480 112">
+<rect width="480" height="112" fill="#8d8a86" fill-opacity=".38"/>
+<path d="M318 112 Q338 62 326 0 H480 V112Z" fill="#2f6f8f" fill-opacity=".55"/>
+<rect x="21" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="21" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="21" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="21" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="53" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="53" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="53" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="53" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="85" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="85" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="85" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="85" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="117" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="117" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="117" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="117" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="149" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="149" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="149" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="149" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="181" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="181" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="181" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="181" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="213" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="213" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="213" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="213" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="245" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="245" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="245" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="245" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="277" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="277" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="277" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="277" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="309" y="8" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="309" y="36" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="309" y="64" width="20" height="17" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<rect x="309" y="92" width="20" height="14" rx="2" fill="#d9d2c4" fill-opacity=".22"/>
+<g stroke="#e9e2d3" stroke-width="6" stroke-linecap="round" fill="none" stroke-opacity=".85">
+<path d="M0 28H322"/>
+<path d="M0 56H322"/>
+<path d="M0 84H322"/>
+<path d="M16 0V112"/>
+<path d="M48 0V112"/>
+<path d="M80 0V112"/>
+<path d="M112 0V112"/>
+<path d="M144 0V112"/>
+<path d="M176 0V112"/>
+<path d="M208 0V112"/>
+<path d="M240 0V112"/>
+<path d="M272 0V112"/>
+<path d="M304 0V112"/>
+<path d="M60 112 L150 0" stroke-width="3" stroke-opacity=".5"/><path d="M322 56 H480" stroke-width="4" stroke-opacity=".45"/></g></svg>

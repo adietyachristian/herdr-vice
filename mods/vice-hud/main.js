@@ -40,7 +40,7 @@ export default class ViceHud extends View {
         .on_click(action).child(svg(`mods/vice-hud/${icon}.svg`).size(14))
         .when(!collapsed, el => el.child(label.toUpperCase()));
       const ready = div().size(6).rounded_full().bg(t.accent);
-      return v_flex().size_full().bg(t.chrome).border_t(2).border_color(t.accent).px(8).pt(4).pb(8).text_size(13)
+      return v_flex().size_full().bg(t.chrome).border_t(1).border_color(t.border).px(8).pt(4).pb(8).text_size(13)
         .when(collapsed, el => el.px(0).items_center())
         .child(row("settings", "settings", "Settings", false, () => run("app.settings"))
           .when(Boolean(updates().app.ready), el => el.child(collapsed ? ready.absolute().top(5).right(6) : ready)))
@@ -64,17 +64,16 @@ export default class ViceHud extends View {
       .child(div().absolute().left(3).top(3).text_color("#ff2f92").child(text))
       .child(div().relative().text_color("#ffffff").child(text));
     return div().relative().size_full().bg(t.chrome).overflow_hidden()
-      .child(image("mods/vice-hud/art/sunset.svg").absolute().top(0).left(0).w(268).h(190))
+      // The sky is as wide as the sidebar can get and stays centred; the palms hug its edges.
+      .child(h_flex().absolute().top(0).left(0).right(0).h(190).justify_center()
+        .child(image("mods/vice-hud/art/sky.svg").flex_none().w(480).h(190)))
+      .child(image("mods/vice-hud/art/palms-left.svg").absolute().bottom(0).left(0).w(96).h(190))
+      .child(image("mods/vice-hud/art/palms-right.svg").absolute().bottom(0).right(0).w(86).h(190))
       .child(h_flex().absolute().top(10).right(10).gap(5)
         .child(chip("search", "search", () => run("mod.open", { name: "picker" })))
         .child(chip("sidebar-toggle", "sidebar", toggleSidebar)))
       .child(v_flex().absolute().top(38).left(0).right(0).items_center()
         .child(title("VICE", 46))
-        .child(div().px(7).rounded(3).bg("#14072acc").font_family("Anton").text_size(11).text_color("#fff1f8").child("H E R D R   ·   L E O N I D A")))
-      .child(h_flex().absolute().bottom(8).left(62).right(62).py(4).rounded(14).bg("#14072acc").justify_center().items_center().gap(4)
-        .children([0, 1, 2, 3, 4].map((i) => {
-          const on = i >= 5 - stars;
-          return svg(`mods/vice-hud/art/${on ? "star" : "star-empty"}.svg`).size(20).text_color(on ? "#ffffff" : "#ffffff66");
-        })));
+        .child(div().px(7).rounded(3).bg("#14072acc").font_family("Anton").text_size(11).text_color("#fff1f8").child("H E R D R   ·   L E O N I D A")));
   }
 }

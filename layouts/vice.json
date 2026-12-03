@@ -50,6 +50,16 @@
           ]
         },
         {
+          "id": "radar",
+          "type": "block",
+          "size": {
+            "px": 168
+          },
+          "content": {
+            "mod": "vice-radar"
+          }
+        },
+        {
           "id": "sidebar-footer",
           "type": "block",
           "content": {
@@ -110,8 +120,8 @@
                     "color": "border"
                   },
                   "focus": {
-                    "width": 2,
-                    "color": "accent"
+                    "width": 1,
+                    "color": "#ffffffaa"
                   },
                   "radius": 10,
                   "gap": 8,
